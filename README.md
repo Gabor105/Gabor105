@@ -54,7 +54,7 @@ Ce que je cherche à développer :
     </td>
     <td valign="top">
       <h3>Find Pierrot</h3>
-      <p>Description en une ou deux phrases : l’objectif du projet, le problème résolu et le résultat obtenu.</p>
+      <p>Jeux d'énigme backend codé en python.</p>
       <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" height="32" alt="Technologies" />
       <br /><br />
     </td>
@@ -68,7 +68,7 @@ Ce que je cherche à développer :
     </td>
     <td valign="top">
       <h3>L'odyssée du curseur</h3>
-      <p>Description en une ou deux phrases : l’objectif du projet, le problème résolu et le résultat obtenu.</p>
+      <p>Jeu web dans lequel tu contrôle un vaisseau spatial à l'aide de ta souris.</p>
       <img src="https://skillicons.dev/icons?i=html,css,js,nodejs&theme=dark" height="32" alt="Technologies" />
       <br /><br />
     </td>
@@ -82,7 +82,7 @@ Ce que je cherche à développer :
     </td>
     <td valign="top">
       <h3>Chess multigame</h3>
-      <p>Description en une ou deux phrases : l’objectif du projet, le problème résolu et le résultat obtenu.</p>
+      <p>Un jeu d'échec en local.</p>
       <img src="https://skillicons.dev/icons?i=react,typescript,js,css,mysql&theme=dark" height="32" alt="Technologies" />
       <br /><br />
     </td>
