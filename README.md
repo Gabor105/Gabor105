@@ -83,7 +83,7 @@ Ce que je cherche à développer :
     <td valign="top">
       <h3>Chess multigame</h3>
       <p>Un jeu d'échec en local.</p>
-      <img src="https://skillicons.dev/icons?i=react,typescript,js,css,mysql&theme=dark" height="32" alt="Technologies" />
+      <img src="https://skillicons.dev/icons?i=react,typescript,js,css,mysql,html&theme=dark" height="32" alt="Technologies" />
       <br /><br />
     </td>
   </tr>
